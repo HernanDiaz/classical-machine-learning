@@ -1,0 +1,481 @@
+message,topic
+"I need you to put a new tire on, mine is all cracked",workshop
+"I bought it late last night, does it go out today?",order
+"There's no number on the building, can I send you my location?",order
+"I'm 6'3"", do you have any rental bikes in my size?",rental
+"The pump doesn't fit my valve, I'd like to return it",return
+"I paid and the website went blank, no idea if it went through",order
+The order won't let me choose the size of the bike. Do I put it in the comments when I pay?,order
+I bought a bike for my daughter and it's too big for her. Can we exchange it for a smaller one?,return
+Where do I see the status of my purchase?,order
+Do you fix bikes that weren't bought at your store?,workshop
+A spoke broke and the wheel is bent now. Can you fix it the same day if I bring it in first thing?,workshop
+Could you put a gift note in the package?,order
+"Good morning, what time do you open on Sunday? We'd like to get an early start on a ride.",rental
+I've had two flats on the same wheel in one week. Maybe there's something stuck in the tire and I just can't see it.,workshop
+Are you open on holidays?,rental
+"Can I just walk into the store to exchange a size, no appointment?",return
+"I'd like to cancel my Thursday appointment at the shop, I can't make it",workshop
+"Only half my order showed up, is the rest coming separately?",order
+"We want to go watch the sunset, can we return them at ten at night?",rental
+I notice the rear wheel vibrates above a certain speed. Could it be out of true?,workshop
+I wanted to give my partner a tandem ride as a present. How much is it and how far ahead do I have to book?,rental
+Can I pay in installments?,order
+How old do you have to be to ride an electric one?,rental
+Could you take a look at why the battery drains so fast?,workshop
+I ordered the bike in blue and the confirmation email says green. Can you change it before it ships?,order
+"I'm coming with a nine month old baby, is that okay?",rental
+"I don't want another one just like it, I want the money",return
+Do kids pay the same as adults? What age do your bikes start at?,rental
+You told me I could exchange it no problem and now they won't do it at the store. Who do I complain to?,return
+After I cleaned it with a pressure washer the bike sounds like there's sand in it. Did I ruin the bearings?,workshop
+The glasses are way too tight on me. Is there another size or am I stuck with them?,return
+"Bent my derailleur hanger in a fall, do you have a spare?",workshop
+The backpack came with a broken zipper. I'm sending you a picture. Will you send me another without me returning this one?,return
+The battery doesn't sit right in its slot anymore and it moves around on the road. I'm scared it'll fall out.,workshop
+What time do you deliver? I work mornings and I have to plan to be at home.,order
+How long does the refund take?,return
+Any bikes left for this afternoon?,rental
+What time do you open on Saturdays?,rental
+Is it cheaper online than in the store?,rental
+"I got the package, but the lock I bought is missing. Is it coming in another shipment?",order
+"Hi, my seat keeps sliding down no matter how hard I tighten the clamp",workshop
+Could you grease and clean up an old bike that belonged to my grandfather?,workshop
+"Hi, we're four adults and two kids and we want to rent bikes on Saturday. How much would it be for the whole day?",rental
+The pants shrank when I washed them the way the label says. Will you exchange them or give me back what I paid?,return
+Why do you need my ID for the delivery?,order
+"The chain has come off three times this week, can you adjust it for me?",workshop
+I get a metallic noise from the pedals when I climb hills. I don't know if it's the bottom bracket or the pedal itself.,workshop
+How much is it to rent a bike for the whole day?,rental
+Does the rental bike come with a lock?,rental
+Can a helmet be returned if I wore it just once?,return
+The glasses arrived broken,return
+If I return it do I lose the discount I had?,return
+Do you need a lot of experience to ride a mountain bike?,rental
+I got somebody else's order,order
+"My son doesn't want it, could I return it even though it's been twenty days?",return
+I've been waiting ten days and nobody tells me anything,order
+"The water bottle smells like plastic, I don't want it",return
+My shifter has gotten stiff and I have to push it with my whole hand. Maybe it needs some grease.,workshop
+I'd like to put on a bigger cog so I can climb better. Does the chain have to be changed too?,workshop
+Do you have any family deals?,rental
+Can you get to the lighthouse and back in one afternoon? Will the battery on the electric bikes last that far?,rental
+What paperwork do we need to rent? We're from abroad and we have passports.,rental
+Is the downtown store still open?,rental
+The light you sent me doesn't work. I changed the batteries and nothing. I want another one or my money back.,return
+"The large is huge, I need a medium",return
+"My charger turned out to be defective, will you exchange it without a receipt?",return
+Do the bikes have lights? We'll be coming back after dark,rental
+My rear shock is leaking oil,workshop
+How many days do I have to return something I bought on the website? I can't find the policy.,return
+The bike's screen turns on but the motor doesn't help. I tried charging the battery and it's still the same.,workshop
+I want to change the payment method on my order,order
+"There's a crack in my rim, is it dangerous to keep riding on it?",workshop
+Do you have bikes available this afternoon? It's for two people and a couple of hours.,rental
+"The shoes hurt my feet, I've only worn them in the house",return
+Are the prices by the hour or by the day?,rental
+Will you hold my reservation if I'm half an hour late?,rental
+Are your guided rides in Spanish too? Some friends from out of town are coming next week.,rental
+"The right grip spins around, it's super slippery",workshop
+Do I pay for the return shipping?,return
+I'm getting an error code E07 on the display,workshop
+I was refunded less money than I paid,return
+"I need to replace the battery, mine is already five years old",workshop
+The delivery driver left a note saying I wasn't home. When are they coming back?,order
+I'd like to drop my bike off on Monday for a tune-up,workshop
+Can I pay cash on delivery?,order
+"The bike I received has a scratched frame. I don't want to keep it like this, will you exchange it for another one?",return
+My return shows up as rejected and I don't know the reason,return
+Can I take the bike on the train?,rental
+When I pedal hard there's a click click coming from the bottom bracket,workshop
+"The tracking says the package was delivered, but nobody rang at my house. Where is it?",order
+The battery on my e-bike won't go past 40% even if I leave it charging all night,workshop
+"I don't like the color, it looked darker on the screen. Will you exchange it for the black one?",return
+I need the label to send the package back. You told me it would come by email and I don't have it.,return
+Just wanted to know if my package has shipped yet,order
+We reserved for three days and now we can only do two. Will you refund us the difference?,rental
+The bike shorts came unstitched the first day,return
+It's a birthday present and it has to get here before the 15th. Can you guarantee the delivery date?,order
+Can I pay for the rental with a card?,rental
+"I'm not sold on the seat, I'm still sore after a week",return
+"I'm not happy with the wheels, I want my money back",return
+I mailed it back on the 3rd and you still haven't answered,return
+Are the rental bikes insured?,rental
+"I think the brake pads are worn out, it's metal on metal",workshop
+Are there lockers to leave our backpacks in while we ride?,rental
+The package has been at the carrier's warehouse for a week and it isn't moving. Can you guys get on them about it?,order
+Is the store open on Christmas Day? We're spending the holidays in town and wanted to go for a bike ride.,rental
+Do you ship the electric bike assembled and with the battery charged? I don't have any tools at home.,order
+"Hey, do you close at midday in the summer? It would work well for us to pick them up around three.",rental
+Broke my brake lever in a dumb fall,workshop
+I wanted to reserve two e-bikes for the long weekend,rental
+"I need the bike by Saturday, do you have time to change the brakes?",workshop
+The payment link has expired,order
+Just wondering if you've had a chance to see what was wrong with the motor,workshop
+Can I return something in the store that I bought online?,return
+Do I have to send it in the original box?,return
+Where can we park near the store? We're driving in from another city.,rental
+"I'm making a warranty claim on the motor, it's six months old",return
+Do I get a discount if I order five bikes for a club?,order
+Can sale items be returned too?,return
+"My wife is 5'1"" and I'm 6'4"". Do you have cruisers in those sizes for this weekend?",rental
+Do we need to reserve the electric bikes or can we go straight to the store? There would be two of us.,rental
+Does the warranty cover worn brake pads? They lasted two months and that seems like nothing to me.,return
+I placed two orders back to back. Can you send them together and refund me one shipping charge?,order
+Does shipping for small parts take a week too?,order
+Can you confirm that it went through okay?,order
+I accidentally rode my bike into the river and now the hub sounds like sand,workshop
+"My boyfriend and I want to do a ride of about 20 miles, which one do you suggest?",rental
+A screw came off my rear rack and I can't find it,workshop
+How much is it to put new tape on the handlebars?,workshop
+"I need a quote for replacing the chain, cassette and chainrings",workshop
+How much is the late fee if I bring it back late?,rental
+"The front brake isn't stopping anything, I squeeze the lever all the way in",workshop
+Do you rent scooters too?,rental
+How much do you charge for a full tune-up? I haven't touched it in two years,workshop
+The cover I bought doesn't cover the whole bike,return
+"I bought the chain and the tools, will it all come together?",order
+You sent me kids' gloves and I ordered adult ones. Who pays for the return?,return
+I forgot to put the apartment number in the address,order
+My daughter fell and the little wheel doesn't spin anymore,workshop
+"The front wheel isn't true, it touches on one side",workshop
+Somebody hit my parked bike and now the handlebars are crooked,workshop
+Is there a bike lane from downtown?,rental
+I've noticed the headset is loose when I use the front brake,workshop
+Can I pay half now and the other half when I pick it up?,rental
+I think my fork has been bent since the crash. Could you check it before I ride again?,workshop
+My tubeless tire is leaking sealant from the side,workshop
+"I want to return the helmet, it's too small for me",return
+"You fixed my bike this morning, but when I got home the gears started skipping again. Should I bring it back?",workshop
+I never got the confirmation email for my purchase,order
+I inherited a bike from the seventies and I want to restore it. Do you do that kind of work in the shop?,workshop
+Could you look at my steering? I feel a little knock in the handlebars every time I go over a bump.,workshop
+The delivery driver called me and I couldn't understand a word,order
+"If something breaks on the rental bike during the ride, who pays for it? Is insurance included?",rental
+"The motor has made noise since day one and the bike is new. I don't want you to repair it, I want to exchange it.",return
+I'm a teacher and I want to organize an outing with 25 students. Do you have bikes for everyone and a guide?,rental
+My clipless pedals don't release well and I've fallen over twice standing still. Can you adjust them for me?,workshop
+Is the first half hour still free? I read it in a city brochure.,rental
+"We're having a bachelorette party, what can you offer us for ten people?",rental
+Can you bring it to my hotel?,rental
+The fender rubs on the wheel and I don't know how to adjust it,workshop
+"The rain jacket lets water through, it's not waterproof like you say",return
+I'd like to make an appointment with the shop for next week. It's to replace both tires and check the brakes.,workshop
+"The seat is really uncomfortable, I only tried it for one day. Will you let me return it or does that count as used?",return
+How long does it take to get to Canada?,order
+How many gears do the rentals have?,rental
+I left my bike yesterday and forgot to ask you to check the lights too,workshop
+Can we pick up the bikes at eight in the morning? The website says you open at ten.,rental
+The lock you sold me doesn't close right. I took it to the store and they told me to write here.,return
+I returned the basket because it came broken and you sent me another one just as broken. I want my money.,return
+Where exactly are you? I can't find the street,rental
+"The driver says nobody was there, but I was home",order
+How much is shipping to Alaska? I want to buy a kid's bike and the price doesn't show up until the end.,order
+Can you leave the package at the store and I'll come pick it up?,order
+"I forgot what time my reservation is, can you tell me?",rental
+"Hi, what days are you closed?",rental
+Is the store open in August?,rental
+I need an invoice for my purchase made out to my company,order
+I want to change my pedals but I can't get the left one off,workshop
+You told me it was coming Thursday and it's Saturday,order
+Still waiting for the battery I ordered in October,order
+I need proof of purchase for my insurance,order
+I wanted to know the price for a whole week in July,rental
+Can I make a reservation over the phone? I can't figure out the calendar on the website.,rental
+I wanted to exchange the basket for a smaller one,return
+These lights aren't the ones in the ad,return
+"The website says there are two in stock, but when I go to buy it tells me there are none left. Do you have it or not?",order
+"It's all rusty, is it worth fixing or should I just buy another one?",workshop
+Do you rent road bikes or only cruisers?,rental
+Does the warranty cover a flat?,return
+Can you hold the blue bike for me until I get paid?,order
+"One of the two tires I ordered is missing, there was only one in the box",order
+You charged me for shipping even though my purchase was over the minimum. Can you look into it?,order
+Got a flat on my way to work. Do you swap the tube on the spot or do I have to leave the bike?,workshop
+I wanted to know if it's safe to pay by card on your website. It's my first time buying from you.,order
+The motor cuts out on hills and comes back a few seconds later,workshop
+Does the price include tax and shipping?,order
+"Hi, I have a road bike that's been sitting for months. I'd like you to give it a tune-up and tell me if the chain needs replacing.",workshop
+Do I need a reservation or can I just show up?,rental
+The shift cable snapped and now it's stuck in the smallest cog,workshop
+I can't find the invoice in my account,order
+The pedal broke a month after I bought it and I want a new one,return
+The page gives me an error when I enter my card,order
+Do you know an easy trail to do with kids?,rental
+Do you have helmets for four year olds?,rental
+The backpack has a torn seam straight from the factory,return
+"I'd like to back out of the purchase, I'm still within the fourteen days",return
+"Hi, I ordered the lights days ago and it's still processing",order
+"It's not what I expected, it looked like a different color in the picture",return
+"Hi, I bought a helmet a week ago and it's too small. Can I exchange it for the large?",return
+I ordered the black seat and the email says brown,order
+"We're going to ride the Oregon coast, do you rent by the week?",rental
+It says free shipping over $50 and I got charged 6 dollars,order
+I bought a bike two weeks ago and you told me it would take five days. When am I going to get it?,order
+Do you have a phone number? Nobody's answering me,rental
+"I reserved three bikes and it turns out there are four of us, any left?",rental
+Can I get insurance on the shipment of the bike?,order
+You said you'd give me my money back and I don't see it in my bank account,return
+"My front wheel got stolen. Do you have one that would fit an old cruiser, and can you put it on for me?",workshop
+Is there a discount for school groups?,rental
+I got a customs notice and I don't understand why,order
+The battery I bought in May has stopped charging. It's still under warranty and I want a new one.,return
+I got the replacement and once again it's the wrong size,return
+Yesterday I got a notice that my order was going out and today it says processing. I don't get it.,order
+"Hey, I made a mistake when I entered the delivery address. Do I still have time to change it before you ship it?",order
+My electric bike shuts itself off when I set the assist to max. Then I have to take the battery out to get it started.,workshop
+I need the weight and size of the package to see if it'll fit in my car,order
+"the rear light doesn't work, I think it's the wire",workshop
+We're coming in on a cruise ship and only have five hours. Is the store far from the dock?,rental
+"The jersey is too big on me, can I exchange it for one size down?",return
+My chain skips when I take off from a stoplight,workshop
+How much would it cost me to get the frame painted?,workshop
+Will you let me know before the delivery guy comes?,order
+I want to add a tube to the order I just placed,order
+"I changed the chain myself and now it skips, what did I do wrong?",workshop
+"I lost the receipt, can I return it anyway?",return
+What's the last day to exchange Christmas gifts?,return
+"The lock came with no keys, it's useless to me like this",return
+Is there anywhere to eat along the trail?,rental
+"When I use the front brake I hear a loud squeal that scares people. The pads are new, from a month ago.",workshop
+We're running late and won't make it by seven to drop off the bike. Is anyone at the store after that?,rental
+"I got my refund, but the shipping cost is missing. Don't you refund that?",return
+"My brakes aren't working well, I have to squeeze really hard to stop. Is it the pads or the cable?",workshop
+"I sent a bank transfer, did you get it?",order
+I wanted to add a pair of gloves to yesterday's order. Is that possible or do I have to pay shipping again?,order
+"My kid's bike is too small for him now, would you take it in trade for another?",return
+It makes a weird noise but only when it's raining,workshop
+I bought a child seat and it's not compatible with my bike. It's brand new and I want a full refund.,return
+What happens if I get a flat on a rental bike?,rental
+The size of the shoes doesn't match the one on the chart. Can I return them and get the next size up?,return
+It sounds like a rattle when I stop pedaling,workshop
+Your website says in stock but you're telling me it takes two weeks,order
+How late can we return the bikes? We'd like to grab dinner along the way.,rental
+"Hi, you said you'd let me know when it was fixed and I haven't heard anything",workshop
+I bought two things and only one shows up in the confirmation. Did the order go through right?,order
+"I wanted to make an appointment with the shop, any afternoon works for me",workshop
+I bought two of the same by mistake and want to return one,return
+I can't get the back wheel off to change the tube. Will you show me how to do it or should I leave it at the shop?,workshop
+My pants got caught in the chain and now the chainring is bent. Can that be fixed or do I need a new one?,workshop
+Can I return something I bought on sale? It's a jacket I haven't worn.,return
+I'd like to exchange the gloves for some thicker ones,return
+The front derailleur rubs on the chain in the big ring,workshop
+How many hills are there on the vineyard route? I haven't been on a bike in years and I don't want to suffer.,rental
+What's the price difference between the regular one and the electric one?,rental
+I asked for store pickup and you sent it to my house,order
+Can you give me the tracking number? I deleted the email by accident.,order
+I paid with my mom's card and the invoice came out in my name. Can you correct it?,order
+What time does the driver usually come by?,order
+"I want to switch colors, I'd rather have the red one",return
+Can you deliver it on Saturday? Nobody's home during the week,order
+My front light runs off a dynamo and it flickers all the time. Can you fix it or should I get a battery one?,workshop
+I wanted to exchange some bike shorts for a more expensive pair. Do you just charge me the difference?,return
+The seat moves from side to side and I can't get it tight. I think the bolt is worn out.,workshop
+Does the refund go back to the same card?,return
+I paid by bank transfer on Thursday and my order is still pending. Should I send you the receipt from the bank?,order
+"I already sent the package back, did you get it?",return
+"The phone mount doesn't hold anything, what a rip-off",return
+"I want to file a complaint, nobody is giving me a solution",return
+Do I also get back what I paid for shipping?,return
+"If it rains on Sunday, can I cancel my reservation?",rental
+Would you adjust the height of my seat and handlebars? My back hurts,workshop
+How long does it take you to true a wheel?,workshop
+The helmet came with a broken buckle,return
+"It came with no manual and no screws, so I'm sending it back",return
+The package has been sitting in Sacramento since Tuesday,order
+I just bought a jersey and I'd like to change the size before you ship it,order
+"The light I bought stopped working after three days, I want you to replace it",return
+I sent the jersey back two weeks ago and you still haven't refunded my money. How long does it take?,return
+I got a text asking me for money for the delivery. Is it from you or is it a scam?,order
+"The stem won't tighten, the bolt is stripped",workshop
+Do you have adaptive bikes for someone with limited mobility?,rental
+My rear derailleur hit the spokes and got bent. Can it be straightened or do I have to buy another one?,workshop
+The charger gets really hot and smells weird,workshop
+"The pump I bought broke the second time I used it. I assume it's under warranty, how do I make a claim?",return
+I saw that you rent bikes by the hour. How much is an hour and what's the minimum?,rental
+the screen on my electric bike hasn't turned on since yesterday,workshop
+Is the waterfall trail very hard?,rental
+"I've been waiting for my order since the 2nd and I need the lights now. If it takes any longer, I'd rather cancel.",order
+My dog weighs eighteen pounds. Is there a rental bike with a basket he'd fit in?,rental
+The carrier never came to pick up my return,return
+How long do I have to return a purchase?,return
+Can I change the delivery address? I put the wrong building,order
+Can you bring the bikes to where we're staying and pick them up at night? We're two miles away.,rental
+I want to rent five mountain bikes for Memorial Day weekend. Is there a group discount?,rental
+Is same-day store pickup available?,order
+Can I combine two orders and pay shipping just once?,order
+When will you have the white helmet back in stock? I have it in my cart,order
+Can you tell me if my bike is ready? I left it on Tuesday to get the chain replaced,workshop
+How much would it cost to replace the rear brake cable? It snapped and I don't dare ride it like this.,workshop
+The order was a gift and I need it to arrive before Friday,order
+"I want to buy a helmet that says it's sold out. Do you know when you're getting it, and can I pay for it now?",order
+My purchase isn't in my history,order
+The zipper broke the first time I used it,return
+Is there parking near the store?,rental
+Can you change my chain while I wait? I work nearby and could stop by on my lunch break.,workshop
+The driver told me the package is damaged and he's taking it back to the warehouse. Are you sending me another one?,order
+Is a helmet included with the rental?,rental
+Can I pick up the package at the store myself instead of having it delivered? I live close by and it's easier for me.,order
+My disc brakes squeal like crazy when it rains,workshop
+Do I have to clean the bike before I bring it back?,rental
+I want to change my reservation from Saturday to Sunday,rental
+"The bell doesn't ring, it's a dud",return
+I want to make a warranty claim on my frame. There's a crack in one of the welds and the bike is a year old.,return
+"The gears don't shift right, especially going up to the big cogs",workshop
+Do you have seats for a two year old? Are they included in the rental price?,rental
+"I'm leaving on vacation Monday, can you push back the delivery?",order
+"I want a bike for two hours, just to take a spin along the river",rental
+"My parents are 70, which bike would you recommend for an easy ride?",rental
+My hub gear gets stuck in third,workshop
+"The child seat doesn't fit my rack, I want to swap it for a different one",return
+I need the invoice for my last order with my company's information on it. The website only lets me download the receipt.,order
+Does the rental include a helmet and a lock? How about a map of the area?,rental
+"We get in by train at ten, could we pick up the bikes then?",rental
+Can I try an electric one before I decide?,rental
+I missed the return deadline by one day because I was traveling. Could you make an exception?,return
+"The bike computer isn't compatible with my bike, will you exchange it?",return
+"I reserved a bike for tomorrow, but it's supposed to rain all day. Can I move it to next week without paying more?",rental
+When is my order getting here? I placed it a week ago,order
+Can I pick up the bike on Friday afternoon and only pay for Saturday?,rental
+How late can I bring the bike back?,rental
+Any openings this week to replace some brake pads?,workshop
+"Hi, I placed an order on Monday and still haven't gotten any email with the tracking. Has it shipped yet?",order
+Do you ship to Hawaii?,order
+"I'm a student, do I get a discount?",rental
+"The crank axle is loose, I can move it by hand",workshop
+Can you rent a bike if you're under 18? My son is 16 and wants to come with his friends.,rental
+"My folding bike doesn't latch right, the hinge is really stiff",workshop
+The whole frame shakes when I brake,workshop
+Do you do guided rides?,rental
+My chain slips on the 28 cog,workshop
+Can I return it if I already took the tag off?,return
+Can I split the payment in three? The bike I want to buy costs more than I had planned.,order
+I won't be home this week. Can you hold the shipment until Monday or send it to a pickup point?,order
+I want to return some shoes that arrived yesterday. I haven't worn them. What do I have to do?,return
+Do you take payments by phone app?,order
+The handlebar I bought is wider than what it said on the website,return
+"I want a bigger cog for climbing, can you put one on for me?",workshop
+I've tried to pay three times and the website gives me an error. Did you charge me or do I have to order again?,order
+Is there 24 hour delivery?,order
+"I want to return the bike, I tried it and it's too big for me",return
+My bike has been making a noise for a month and I can't find where it's coming from,workshop
+The seatpost clamp is broken,workshop
+My back wheel rubs against the brake and makes a horrible noise when I pedal,workshop
+"The paint peeled off after two months, is that covered by the warranty?",return
+Can I return an online purchase at the store? That way I save on postage.,return
+It won't let me apply the discount code at checkout,order
+I wanted to cancel Wednesday's appointment at the shop and move it to Friday. The bike still has the same noise.,workshop
+Do I get the deposit back right away?,rental
+Do you rent bikes for riding the whole Oregon coast? We'd need saddlebags and to pick them up in Astoria.,rental
+"I changed my mind about the purchase, I haven't even opened the box",return
+Do you have tandems?,rental
+"I typed the wrong zip code, can you fix it?",order
+I'd like to rent a bike for a month to get to work. Do you have any special rates?,rental
+"I want to cancel the order I placed this morning, I picked the wrong color",order
+I returned two items and you only refunded me for one. Can you check on that?,return
+Do I get my money back or do you give me store credit?,return
+The speed sensor always says zero,workshop
+Are dogs allowed in the store?,rental
+After the tune-up the gears are still skipping,workshop
+Do you give estimates before you repair? I have an old bike and I don't want to spend more than it's worth.,workshop
+The discount code you emailed me doesn't work. I enter it when I'm paying and it says it's not valid.,order
+"I'll keep it if you give me something off for the dent, if not I'm returning it",return
+Do you close for lunch?,rental
+You gave me store credit and it expired,return
+The box arrived open but everything's inside,order
+Do you ship to a pickup point?,order
+I need somebody to put on some new wheels that I already bought. Do you do that and what do you charge?,workshop
+"The battery arrived defective, it won't charge",return
+"My chain came off while I was riding and scratched up the whole frame. I want you to check the derailleur, I don't trust it.",workshop
+I want to pay part of it with a gift card and the rest with my bank card,order
+"I picked the wrong tire size. It hasn't been mounted, can I exchange it for the right one?",return
+I'm interested in trying out a bike for a weekend before I buy it. Would you take the rental off the price?,rental
+How many miles does the battery last on the electric bikes you rent?,rental
+The battery on my e-bike lasts half as long as it did last year. Can you check if it's bad or if that's normal for its age?,workshop
+"The tube isn't my size, I haven't used it",return
+You charged me twice for the same order,order
+Which shipping company do you use?,order
+"I don't want the bike computer anymore, I bought a different one. The box is unopened, do I get all my money back?",return
+We want to ride the rail trail and come back by train. Can we leave the bikes at the other end?,rental
+I'd like to return a gift without the person who bought it finding out. Is that possible?,return
+I placed an order with you over the phone and I don't have anything in writing. Can you send me the confirmation and the total?,order
+My order shows as delivered and there's nothing here,order
+Tracking has said out for delivery for three days now,order
+Can you ride from the store to the beach?,rental
+"I want to buy two bikes, do I pay for shipping once or twice?",order
+"What's the price of the basic tune-up and what does it include? The brakes are fine, but it won't go into gear.",workshop
+Can the electric rentals be plugged in anywhere?,rental
+Is the first tune-up after buying the bike free?,workshop
+Good morning. I crashed yesterday and now the front wheel rubs on the brake pad. Could you true it for me?,workshop
+I'd like to rent a mountain bike this weekend,rental
+I checked out as a guest and don't have an account. How can I see where my order is?,order
+"The phone mount broke on the very first bump. Great quality, guys. I want my money back.",return
+"I bought a rack and can't figure out how to mount it, will you install it for me?",workshop
+My tracking number doesn't work on the carrier's website,order
+I have two charges at the bank for the same purchase. I think I hit the pay button twice.,order
+How much is the deposit? Can I pay it by card or does it have to be cash?,rental
+Do I need to bring an ID?,rental
+"The pedals aren't the ones in the picture, these are plastic. I don't want them, tell me how to send them back.",return
+"One of my pedals snapped, can you replace it today?",workshop
+"I want to send a bike to my brother, who lives in France. Do you ship there and how long does it take?",order
+Do you look at electric scooters or just bicycles?,workshop
+The helmet arrived with a dent and I don't trust it to protect me. I want you to replace it.,return
+I placed the order without signing up and don't know how to track it,order
+What are your summer hours?,rental
+My tire goes flat in two days and I can't find the hole,workshop
+Do you pick it up at my house or do I take it to the post office?,return
+I'd like to cancel the purchase I made a little while ago. I saw that the delivery time is really long.,order
+My bike arrived with a scratch on the frame,return
+"My billing address is different from the delivery one, where do I put that?",order
+Do you rent seats for little kids?,rental
+"I only returned part of the order, how much would I get?",return
+My bike's been sitting since winter and I want to get it in shape before I ride,workshop
+Do you guys bleed hydraulic brakes? Mine feel spongy,workshop
+Can you send me the invoice again? I lost it,order
+What does the two-year warranty cover?,return
+"What trail do you recommend for kids who are six and eight? No cars and not too many hills, please.",rental
+Can I rent in the morning and drop it off the next day?,rental
+"You gave me store credit for my return, but I want the money on my card. Don't I have a right to that?",return
+"I need the packing slip not to show the price, because you're shipping it straight to the person getting the gift.",order
+Can you refund me in cash if I paid by card? I don't have that bank account anymore.,return
+"Since it's not coming, I'd rather cancel it",order
+"It's supposed to rain tomorrow, do you rent rain jackets?",rental
+I've never ridden an electric one. Will you show me how it works when I come pick it up?,rental
+Someone gave me gloves and they're not my size,return
+Does the bike come assembled or do I have to put it together?,order
+I want to get my bike ready for a 60 mile charity ride. What do you recommend checking and how long does it take?,workshop
+The carrier came to pick up my return and didn't give me any paperwork. How do I know you have it?,return
+My rear disc brake is leaking fluid and it left a stain on the floor. Do I need to get it fixed right away?,workshop
+The chain you sent me isn't the eleven speed one,return
+Do I have to leave a deposit to rent?,rental
+The carrier left the package with a neighbor I don't even know,order
+"I was given a jacket that's the wrong size. I don't have the receipt, can it be exchanged anyway?",return
+Do you have monthly passes?,rental
+"Not sure what's wrong with it, but it's twice as hard to pedal as before",workshop
+"Good afternoon, I left my bike for repair on Monday and nobody has called me. I wanted to know if it's ready and how much it is.",workshop
+"The fork has no bounce left, it just stays down",workshop
+I returned some shoes two weeks ago and haven't gotten my money,return
+My son says his bike is hard to ride. I looked and the back wheel barely turns when I spin it by hand.,workshop
+Do you have bikes with a big basket or a trailer? We want to bring lunch and spend the day out.,rental
+"I want to use the warranty on my bike, the frame has a crack",return
+Is a cruiser or a mountain bike better for the river path? We're going with an older person.,rental
+"I'd love to turn my bike into an electric one, do you do that kind of conversion?",workshop
+I need the label for my return,return
+"I want to give a friend a day of biking as a gift, do you have gift certificates?",rental
+Can someone else pick up the package? I'm not going to be there and my neighbor could go.,order
+How much is shipping for a complete bike?,order
+Do you do repairs at people's homes?,workshop
+I bought a helmet yesterday and it still says payment pending,order
+Do you have a special price on weekdays?,rental
+"There are six of us, do you have bikes for everybody this Sunday?",rental
+Do you have a trailer for my dog?,rental
+My husband bought the wrong model,return
+"I think I have a broken spoke, the wheel wobbles",workshop
+I'm getting a maintenance warning on my e-bike's display. Is that something you guys do?,workshop
+Can I exchange it for something else even if it costs more? I'll pay the difference,return
+Can the rental bike be returned in another city?,rental
+"When I shift, the chain gets caught between two cogs and makes noise. I tried adjusting it myself and made it worse.",workshop
+The item came opened and looked used,return
+It says my payment was declined but my bank says it went through,order
+I've got a slow leak and don't know if it's the valve,workshop
+You guys sent me the wrong seat,return

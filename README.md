@@ -14,6 +14,8 @@ Cuadernos y datos del libro **Aprendizaje automático clásico**. ¿Cuántas bic
 
 El hilo es Ciclos Norte, una tienda de bicicletas inventada que aprende con datos reales de otros. Cada método se construye primero a mano, para ver cómo funciona por dentro, y después se usa con scikit-learn. Todos se miden con datos que no han visto y se comparan con una solución sencilla.
 
+> *Prefer English?* The English edition, **Classical Machine Learning**, is in the [`en/` folder](./en/).
+
 ---
 
 ## Capítulos
