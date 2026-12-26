@@ -4,8 +4,9 @@ The notebooks, texts, figures and data in this repository are licensed under the
 Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0):
 https://creativecommons.org/licenses/by-nc/4.0/
 
-Exception: alquileres_dia.csv, alquileres_hora.csv, visitas.csv and compras.csv.gz are
-adapted from datasets of the UCI Machine Learning Repository by other authors and keep
+Exception: alquileres_dia.csv, alquileres_hora.csv, visitas.csv and compras.csv.gz
+(and, in the en folder, daily_rentals.csv, hourly_rentals.csv, visits.csv and
+purchases.csv.gz) are adapted from datasets of the UCI Machine Learning Repository by other authors and keep
 their license, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). See README.md
 for the authors, the original sources and the changes made.
 
