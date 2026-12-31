@@ -7,6 +7,10 @@
     <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" alt="Python">
     <img src="https://img.shields.io/badge/Colab-no%20GPU%20needed-orange?logo=googlecolab" alt="Colab">
   </p>
+  <p>
+    <a href="https://www.amazon.com/dp/B0HYDDZVX3"><img src="https://img.shields.io/badge/Amazon-Paperback-FF9900?logo=amazon&logoColor=white" alt="Paperback on Amazon"></a>
+    <a href="https://www.amazon.com/dp/B0HYDM7N5L"><img src="https://img.shields.io/badge/Amazon-Kindle-FF9900?logo=amazon&logoColor=white" alt="Kindle on Amazon"></a>
+  </p>
 </div>
 
 Notebooks and data for the book **Classical Machine Learning**. How many bicycles should be ready tomorrow? Which visit to the website is going to buy? What kinds of customers are there? The book teaches you to answer questions like these with data, and to know whether the answer is good or only looks good.
@@ -61,6 +65,27 @@ Each chapter has its notebook on Google Colab and its video, with Robotín and t
 The first three are published under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. The columns have been renamed, and the weather measurements converted to degrees Celsius, percentages and kilometers per hour.
 
 ---
+
+<!-- serie:inicio -->
+## The series
+
+This book belongs to the **Foundations** track of the **AI in Practice** series. It can be read on its own, and it is a good place to start: it teaches how to learn from data. The others teach how to build applications with language models and put them into production.
+
+| No. | Book | Code | Amazon |
+|---|---|---|---|
+| 2 | **Classical Machine Learning** (this book) | [classical-machine-learning](https://github.com/HernanDiaz/classical-machine-learning/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HYDDZVX3) · [Kindle](https://www.amazon.com/dp/B0HYDM7N5L) |
+| 5 | Building Applications with Language Models | [llm-engineering](https://github.com/HernanDiaz/llm-engineering/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HMX9N1KQ) · [Kindle](https://www.amazon.com/dp/B0HMX44VJ4) |
+| 6 | Tools, MCP and Skills | [ai-tools-mcp-skills](https://github.com/HernanDiaz/ai-tools-mcp-skills/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HPDSVBL3) · [Kindle](https://www.amazon.com/dp/B0GX32NW6F) |
+| 7 | Agents I: Foundations | [ai-agents-foundations](https://github.com/HernanDiaz/ai-agents-foundations/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HNHQY37X) · [Kindle](https://www.amazon.com/dp/B0HNHGF8PV) |
+| 8 | Agents II: Working with Agents on Real Projects | [ai-agents-real-projects](https://github.com/HernanDiaz/ai-agents-real-projects/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HR182MD5) · [Kindle](https://www.amazon.com/dp/B0HR1BF9CG) |
+| 9 | Multi-Agent Systems | [multi-agent-systems](https://github.com/HernanDiaz/multi-agent-systems/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HVR6QFXN) · [Kindle](https://www.amazon.com/dp/B0HVQZ46SJ) |
+| 15 | AI in Production | [llm-in-production](https://github.com/HernanDiaz/llm-in-production/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HXVKTZNQ) · [Kindle](https://www.amazon.com/dp/B0HXTFFST6) |
+
+Did the book help you? An honest review on Amazon, even a two-line one, goes a long way in helping other readers find it: [write a review](https://www.amazon.com/review/create-review/?asin=B0HYDM7N5L).
+
+---
+
+<!-- serie:fin -->
 
 ## License
 

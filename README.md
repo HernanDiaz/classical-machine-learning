@@ -8,6 +8,10 @@
     <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" alt="Python">
     <img src="https://img.shields.io/badge/Colab-sin%20GPU-orange?logo=googlecolab" alt="Colab">
   </p>
+  <p>
+    <a href="https://www.amazon.es/dp/B0HYDN88BV"><img src="https://img.shields.io/badge/Amazon-Tapa%20blanda-FF9900?logo=amazon&logoColor=white" alt="Tapa blanda en Amazon"></a>
+    <a href="https://www.amazon.es/dp/B0HYDHFQD1"><img src="https://img.shields.io/badge/Amazon-Kindle-FF9900?logo=amazon&logoColor=white" alt="Kindle en Amazon"></a>
+  </p>
 </div>
 
 Cuadernos y datos del libro **Aprendizaje automático clásico**. ¿Cuántas bicicletas hay que preparar mañana? ¿Qué visita a la web va a comprar? ¿Qué tipos de clientes hay? El libro enseña a contestar a preguntas así con datos, y a saber si la respuesta es buena o solo lo parece.
@@ -72,6 +76,27 @@ classical-machine-learning/
 Los tres primeros se publican con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Los nombres de las columnas están traducidos, y las medidas del tiempo, pasadas a grados, tantos por ciento y kilómetros por hora.
 
 ---
+
+<!-- serie:inicio -->
+## La serie
+
+Este libro forma parte de la colección **IA en práctica** y pertenece a su itinerario **Fundamentos**. Se puede leer por separado, y es un buen punto de partida: enseña a aprender de los datos. Los demás enseñan a construir aplicaciones con modelos de lenguaje y a ponerlas en producción.
+
+| N.º | Libro | Código | Amazon |
+|---|---|---|---|
+| 2 | **Aprendizaje automático clásico** (este libro) | [classical-machine-learning](https://github.com/HernanDiaz/classical-machine-learning) | [Tapa blanda](https://www.amazon.es/dp/B0HYDN88BV) · [Kindle](https://www.amazon.es/dp/B0HYDHFQD1) |
+| 5 | Ingeniería de aplicaciones con modelos de lenguaje | [llm-engineering](https://github.com/HernanDiaz/llm-engineering) | [Tapa blanda](https://www.amazon.es/dp/B0HMXCBCTN) · [Kindle](https://www.amazon.es/dp/B0HMXG3NXM) |
+| 6 | Herramientas, MCP y skills | [ai-tools-mcp-skills](https://github.com/HernanDiaz/ai-tools-mcp-skills) | [Tapa blanda](https://www.amazon.es/dp/B0HPDMVMHN) · [Kindle](https://www.amazon.es/dp/B0HPB8LGLC) |
+| 7 | Agentes I: fundamentos | [ai-agents-foundations](https://github.com/HernanDiaz/ai-agents-foundations) | [Tapa blanda](https://www.amazon.es/dp/B0HNJPT51T) · [Kindle](https://www.amazon.es/dp/B0HNHBBPXW) |
+| 8 | Agentes II: trabajar con agentes en proyectos reales | [ai-agents-real-projects](https://github.com/HernanDiaz/ai-agents-real-projects) | [Tapa blanda](https://www.amazon.es/dp/B0HR1DYMHW) · [Kindle](https://www.amazon.es/dp/B0HQZQT9XL) |
+| 9 | Sistemas multiagente | [multi-agent-systems](https://github.com/HernanDiaz/multi-agent-systems) | [Tapa blanda](https://www.amazon.es/dp/B0HVR3KJ9Q) · [Kindle](https://www.amazon.es/dp/B0HVR7HGFK) |
+| 15 | IA en producción | [llm-in-production](https://github.com/HernanDiaz/llm-in-production) | [Tapa blanda](https://www.amazon.es/dp/B0HXQ4W7Q4) · [Kindle](https://www.amazon.es/dp/B0HXN3JYLL) |
+
+¿Te ha servido el libro? Una reseña sincera en Amazon, aunque sea de dos líneas, ayuda mucho a que lo encuentren otros lectores: [escribir una reseña](https://www.amazon.es/review/create-review/?asin=B0HYDHFQD1).
+
+---
+
+<!-- serie:fin -->
 
 ## El autor
 
